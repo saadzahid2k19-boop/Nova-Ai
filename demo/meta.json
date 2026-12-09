@@ -1,0 +1,67 @@
+{
+ "last_known": "2024-06-25",
+ "stats": {
+  "stores": 150,
+  "store_products": 8567,
+  "cities": 16,
+  "sold_out_day_share": 0.44528573439919905,
+  "lost_share": 0.2336779229391568,
+  "first_day": "28 Mar 2024",
+  "last_day": "02 Jul 2024"
+ },
+ "results": {
+  "test_start": "2024-06-12",
+  "test_end": "2024-06-25",
+  "plan_start": "2024-06-26",
+  "scores": {
+   "Nova AI": 0.32517930327585826,
+   "Same day last week": 0.4681397213008539,
+   "4-week average": 0.39733378103561195
+  },
+  "plan_scores": {
+   "Nova AI": 0.3106529482575314,
+   "Same day last week": 0.45822217554710876,
+   "4-week average": 0.3741377655948827
+  },
+  "by_family": {
+   "Nova AI": {
+    "Bakery": 0.33573187222111534,
+    "Dairy": 0.3758773934587723,
+    "Fruit": 0.29656930336120174,
+    "Meat": 0.33448891078434834,
+    "Poultry & eggs": 0.3876468547157675,
+    "Seafood": 0.35516225521854405,
+    "Tofu & soy": 0.3681625439168862,
+    "Vegetables": 0.29858782716653487
+   },
+   "Same day last week": {
+    "Bakery": 0.5267130491894383,
+    "Dairy": 0.5592338801767721,
+    "Fruit": 0.380765492527368,
+    "Meat": 0.3742090623180562,
+    "Poultry & eggs": 0.6518220598124516,
+    "Seafood": 0.6259252349238889,
+    "Tofu & soy": 0.6776373912331317,
+    "Vegetables": 0.4294639336882594
+   },
+   "4-week average": {
+    "Bakery": 0.4303765676608852,
+    "Dairy": 0.45075468290989057,
+    "Fruit": 0.31630971197016744,
+    "Meat": 0.3040872430113453,
+    "Poultry & eggs": 0.8288167347135336,
+    "Seafood": 0.4763996322560414,
+    "Tofu & soy": 0.5501551855311643,
+    "Vegetables": 0.33999773953613016
+   }
+  }
+ },
+ "versions": {
+  "python": "3.14.10",
+  "scikit-learn": "1.9.1",
+  "pandas": "3.1.2",
+  "numpy": "2.5.5",
+  "pyarrow": "26.0.1",
+  "streamlit": "1.68.0"
+ }
+}
