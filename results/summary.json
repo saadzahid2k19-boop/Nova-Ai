@@ -1,0 +1,124 @@
+{
+ "data": {
+  "stores": 150,
+  "store_products": 8567,
+  "cities": 16,
+  "sold_out_day_share": 0.44528573439919905,
+  "lost_share": 0.2336779229391568,
+  "first_day": "28 Mar 2024",
+  "last_day": "02 Jul 2024"
+ },
+ "test_days": "12 Jun to 25 Jun 2024",
+ "plan_week_start": "26 Jun 2024",
+ "forecast_error_test": {
+  "Nova AI": 0.32517930327585826,
+  "Same day last week": 0.4681397213008539,
+  "4-week average": 0.39733378103561195
+ },
+ "forecast_error_plan_week": {
+  "Nova AI": 0.3106529482575314,
+  "Same day last week": 0.45822217554710876,
+  "4-week average": 0.3741377655948827
+ },
+ "forecast_error_by_type": {
+  "Nova AI": {
+   "Bakery": 0.3357,
+   "Dairy": 0.3759,
+   "Fruit": 0.2966,
+   "Meat": 0.3345,
+   "Poultry & eggs": 0.3876,
+   "Seafood": 0.3552,
+   "Tofu & soy": 0.3682,
+   "Vegetables": 0.2986
+  },
+  "Same day last week": {
+   "Bakery": 0.5267,
+   "Dairy": 0.5592,
+   "Fruit": 0.3808,
+   "Meat": 0.3742,
+   "Poultry & eggs": 0.6518,
+   "Seafood": 0.6259,
+   "Tofu & soy": 0.6776,
+   "Vegetables": 0.4295
+  },
+  "4-week average": {
+   "Bakery": 0.4304,
+   "Dairy": 0.4508,
+   "Fruit": 0.3163,
+   "Meat": 0.3041,
+   "Poultry & eggs": 0.8288,
+   "Seafood": 0.4764,
+   "Tofu & soy": 0.5502,
+   "Vegetables": 0.34
+  }
+ },
+ "waste_at_10pct_missed": {
+  "Nova AI": 0.0521,
+  "Same day last week": 0.0752,
+  "4-week average": 0.0638
+ },
+ "at_normal_safety_stock": {
+  "Nova AI": {
+   "waste": 0.0316,
+   "missed": 0.1453
+  },
+  "Same day last week": {
+   "waste": 0.0747,
+   "missed": 0.1007
+  },
+  "4-week average": {
+   "waste": 0.0589,
+   "missed": 0.1079
+  }
+ },
+ "normal_safety_level": 0.75,
+ "profit_prices": {
+  "price": 10.0,
+  "cost": 7.0
+ },
+ "profit_per_store_per_week": {
+  "Nova AI": 14734.0,
+  "Same day last week": 13697.9,
+  "4-week average": 14421.7
+ },
+ "profit_gain_vs": {
+  "Same day last week": {
+   "yuan_per_store_per_week": 1036.0,
+   "share": 0.0756
+  },
+  "4-week average": {
+   "yuan_per_store_per_week": 312.3,
+   "share": 0.0217
+  }
+ },
+ "profit_best_levels": {
+  "Bakery": 0.75,
+  "Dairy": 2.0,
+  "Fruit": 2.0,
+  "Meat": 1.0,
+  "Poultry & eggs": 0.75,
+  "Seafood": -0.25,
+  "Tofu & soy": 0.75,
+  "Vegetables": 2.0
+ },
+ "assistant_tests": {
+  "date": "09 December 2026",
+  "model": "gemini-3.1-flash-lite",
+  "store": 118,
+  "cases": 31,
+  "passed": 31,
+  "errors": 0,
+  "pass_rate": 1.0,
+  "grounded_rate": 1.0,
+  "median_seconds": 6.6,
+  "by_category": {
+   "Behaviour": "5/5",
+   "Briefing": "2/2",
+   "Changes": "5/5",
+   "Explaining": "4/4",
+   "Follow-ups": "2/2",
+   "Insights": "8/8",
+   "Ordering": "5/5"
+  }
+ }
+}
