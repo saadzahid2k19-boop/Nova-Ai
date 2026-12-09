@@ -2,6 +2,8 @@
 
 **An AI ordering assistant for fresh-grocery stores, built on real 2024 sales from Dingdong, a Chinese online grocery company.** It predicts how much customers will want of each product over the next 7 days, estimates the sales lost when shelves ran empty, and lets the manager plan, question and change the order by chatting: *"What should I order for tomorrow?"*, *"Why so much eggplant?"*, *"Thursday is a public holiday, adjust it."*
 
+**[▶ Try the live demo](https://nova-ai-grocery.streamlit.app/)**: 3 stores and the trained model, up to 20 chat questions per visit. If nobody has used it for a while, it can take a minute to wake up.
+
 ![Planning tomorrow's order with Nova](screenshots/plan.png)
 
 ## Results
