@@ -1,0 +1,7 @@
+streamlit>=1.46
+pandas>=2.2
+numpy>=1.26
+# The trained model in demo/ was saved with scikit-learn 1.9.1, so the same version loads it
+scikit-learn==1.9.1
+pyarrow>=15
+requests>=2.31

@@ -1,0 +1,19 @@
+# Your Gemini key
+config.json
+.env
+.streamlit/secrets.toml
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Data: download it from Hugging Face; everything else is rebuilt by prepare_data.py
+data/*.parquet
+data/*.csv
+data/*.txt
+!data/README.md
+data/cache/
+data/practice/
+
+error.log
